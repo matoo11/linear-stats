@@ -17,11 +17,11 @@ func Coefficient(nums []float64) {
 		sumy += num
 		sumxy += float64(i) * num
 		sumxsquare += float64(i) * float64(i)
-		sumysquare += num * num 
+		sumysquare += num * num
 	}
-	
-	denominator := (n*sumxsquare - sumx*sumx) * (n*sumysquare - sumy*sumy) 
+
+	denominator := (n*sumxsquare - sumx*sumx) * (n*sumysquare - sumy*sumy)
 	denominator = math.Sqrt(denominator)
-	coeficient := ((n*sumxy - sumx*sumy)) / denominator
+	coeficient := (n*sumxy - sumx*sumy) / denominator
 	fmt.Printf("Pearson Correlation Coefficient: %.10f\n", coeficient)
 }
