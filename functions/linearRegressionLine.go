@@ -20,6 +20,6 @@ func Linearregressionline(nums []float64) {
 	}
 	m := (n*sumxy - sumx*sumy) / (n*sumxsquare - sumx*sumx)
 	b := (sumy - m*sumx) / n
-	fmt.Printf("Linear Regression Line: y= %1fx + %1f\n", m, b)
+	fmt.Printf("Linear Regression Line: y= %.6fx + %.6f\n", m, b)
 
 }
