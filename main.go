@@ -13,6 +13,5 @@ func main() {
 		return
 	}
 	functions.Linearregressionline(nums)
-	
+	functions.Coefficient(nums)
 }
- 
