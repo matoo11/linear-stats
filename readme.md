@@ -64,6 +64,7 @@ Linear Regression Line:= (n*summation(x*y)-summation(x)*summation(y))/(n*summati
 
 ```
 ```
+the Pearson Correlation Coefficent
 denominator := (n*sumxsquare - sumx*sumx) * (n*sumysquare - sumy*sumy)
 denominator = math.Sqrt(denominator)
 coeficient := (n*sumxy - sumx*sumy) / denominator
